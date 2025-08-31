@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        .main{
+            display: flex;
+            justify-content: center;
+            background-color: rgb(22, 22, 22);
+        }
+        .container {
+             width: 80%;
+             height: 100vh;
+             position: relative;
+             background-color: rgb(22, 22, 22);
+             margin-top: 10px;
+        }
+        .item{
+            width: 150px;
+            height: 250px;
+            background-color: white;
+            border: 2px solid BLUE;
+            position: absolute;
+
+        }
+        .item-1{
+            z-index: 2;
+            background-color: #CAF0F8;
+        }
+        .item-2{
+            top: 130px;
+            left: 100px;
+            z-index: 1;
+            background-color: #ADE8F4;
+        }
+        .item-3{
+           top: 320px;
+           left: 200px;
+           z-index: 2;
+           background-color: #90E0EF;
+        }
+        .item-4{
+            top: 130px;
+            left: 300px;
+            z-index: 1;
+            background-color: #48CAE4;
+        }
+        .item-5{
+            left: 400px;
+            width: 200px;
+            height: 200px;
+            background-color: #00B4D8;
+        }
+        .item-6{
+            left: 500px;
+            top: 160px;
+            z-index: 2;
+            height: 220px;
+            width: 180px;
+            background-color: #0096C7;
+        }
+        .item-7{
+            left: 700px;
+            top: 130px;
+            z-index: 2;
+            background-color: #0077B6;
+        }
+        .item-8{
+            top: 160px;
+            left: 870px;
+            z-index: 2;
+            width: 180px;
+             height: 220px;
+             background-color: #03045e;
+        }
+        .item-9{
+             top: 320px;
+           left: 600px;
+           width: 400px;
+           z-index: 1;
+          
+            background-color: #023E8A;
+        }
+        .item-10{
+            
+            left: 1000px;
+            z-index: 2;
+             height: 220px;
+            width: 180px;
+            background-color: rgb(2, 2, 67);
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+ <div class="container">
+        <div class="item item-1"></div>
+        <div class="item item-2"></div>
+        <div class="item item-3"></div>
+        <div class="item item-4"></div>
+        <div class="item item-5"></div>
+        <div class="item item-6"></div>
+        <div class="item item-7"></div>
+        <div class="item item-8"></div>
+        <div class="item item-9"></div>
+        <div class="item item-10"></div>
+    </div>
+    </div>
+   
+</body>
+</html>
